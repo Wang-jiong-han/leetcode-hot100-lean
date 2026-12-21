@@ -1,0 +1,10 @@
+name = "codewithprove"
+version = "0.1.0"
+defaultTargets = ["CodewithProve", "proofDemo"]
+
+[[lean_lib]]
+name = "CodewithProve"
+
+[[lean_exe]]
+name = "proofDemo"
+root = "Main"

@@ -1,0 +1,7 @@
+import CodewithProve.ThreeSumDecisionLowerBound
+
+#print axioms ThreeSum.DecisionLowerBound.changed_yes
+#print axioms ThreeSum.DecisionLowerBound.evaluate_agrees
+#print axioms ThreeSum.DecisionLowerBound.correct_trace_linear_lower
+#print axioms ThreeSum.DecisionLowerBound.correct_query_budget_lower
+#print axioms ThreeSum.DecisionLowerBound.exact_query_optimum
